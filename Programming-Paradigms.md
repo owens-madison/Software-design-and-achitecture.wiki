@@ -9,6 +9,7 @@
 * State: an attribute - the data stored within the object, written as a variable, thought of as a characteristic
 * Behavior: a method - actions that the object can perform, written as a function
 * Difference between a method and a function: Functions can be called independently, whereas methods are functions that belong to a class or object
+* example code: ProgrammingParadigms/ObjectOriented.py
 
 ## **Functional Programming:** 
 **Code is built around small functions, avoiding states and mutable (changeable) data.**
