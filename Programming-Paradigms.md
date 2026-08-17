@@ -1,8 +1,10 @@
-# Programming paradigms: Philosophies about how code should (could) be conceptualized and structured. 
+# Programming paradigms
+**Philosophies about how code should (could) be conceptualized and structured.**
 
 **Programming languages may support one or more paradigms.**
 
-## Imperative: How a program is carried out
+## Imperative
+**How a program is carried out**
 * Defines a specific set of instructions for the program to follow.
 * Controls the flow of the program.
 * Runs slower, and is longer and harder to read.
@@ -15,7 +17,8 @@
 	`print(total) `
 ***
 
-## Declarative: What a program does
+## Declarative
+**What a program does**
 * Code is organized around its desired result rather than how to achieve the desired result, i.e using built-in python methods rather than hand-writing code.
 * Tells the program what you want to be done, and only describes the logic.
 * Runs more quickly, and is shorter and easier to read.
@@ -27,7 +30,8 @@
 
 ***
 
-## Procedural: Program as sequential steps
+## Procedural
+**Program as sequential steps**
 * Code is organized as sequential steps to perform a task, and is best used for data analysis and scripts.
 * Uses functions, loops, local, and global variables.
 * Very simple and easy to see control flow.
@@ -49,7 +53,8 @@
 `}`
 ***
 
-## Functional Programming (FP): Program as small functions
+## Functional Programming (FP)
+**Program as small functions**
 * Code is built around small functions, avoiding states and mutable (changeable) data, and is similar to mathematical equations.
 * Data is immutable, meaning that once it’s created, it cannot be changed. New data structures are created rather than modifying existing ones (i.e no i++).
 * First-class functions: Functions that are treated like variables, meaning that they can be passed as arguments to other functions, returned from other functions, or assigned as a value to variables.
@@ -79,7 +84,8 @@
 > }
 ***
 
-## Object Oriented Programming (OOP): Code is organized as a collection of classes and objects
+## Object Oriented Programming (OOP)
+**Code is organized as a collection of classes and objects**
 * Code is organized as a collection of classes and objects that interact with each other.
 * Promotes modularity, code reusability, and abstraction.
 * Class: A user defined data-type that is the blueprint for an object, encapsulating attributes and methods.
