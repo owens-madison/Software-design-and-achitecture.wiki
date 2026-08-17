@@ -1,4 +1,3 @@
-# Programming paradigms
 **Philosophies about how code should (could) be conceptualized and structured.**
 
 **Programming languages may support one or more paradigms.**
