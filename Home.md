@@ -1,1 +1,1 @@
-Welcome to the SoftwareDesignAndArchitecture wiki!
+I'm currently following the https://roadmap.sh/software-design-architecture guide, and documenting my personal notes and practice code in this repo :)
