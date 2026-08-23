@@ -20,7 +20,7 @@
 
 ### Abstraction vs Encapsulation
 * Abstraction: Provides a template for data as a class to be defined later by a subclass, from which objects can be created
-* Encapsulation: Groups, hides and protects an object’s data (implementation details and states) through access modifiers (and public methods), whose logic is defined by a class.
+* Encapsulation: Groups, hides and protects an object’s members (data and methods which include implementation details and states) through access modifiers (and public methods), whose logic is defined by a class.
 
 ***
 
