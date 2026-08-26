@@ -1,3 +1,2 @@
-**Instead of having to ask (query) an object for its data (state) and then performing an action in return.**
-* Instead of having to extract data from an object in order to perform a behavior, add that behavior to the object itself. 
+**Instead of having to extract (ask) data from an object in order to carry out a function in return, add that behavior to the object itself as a method (tell).** 
 * This encourages encapsulation and reduces coupling. 
