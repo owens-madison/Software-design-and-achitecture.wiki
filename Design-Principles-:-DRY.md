@@ -1,3 +1,4 @@
+## Don't Repeat Yourself
 **Abstract, reusable code should be the goal rather than duplicate code.**
 * Avoid redundancy repetition, and duplication in the codebase as much as possible
 * “Every piece of knowledge must have a single, unambiguous, authoritative representation in a system” - Andy Hunt / Dave Thomas (The Pragmatic Programmer). 
