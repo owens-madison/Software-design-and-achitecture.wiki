@@ -1,4 +1,4 @@
-**A set of design principles used when creating object-oriented software**, developed by Robert C. Martin in 2000 (Design Principles and Design patterns)
+**A set of design principles used when creating object-oriented software**, developed by Robert C. Martin in 2000 (Design Principles and Design patterns).
 
 ## S: Single Responsibility principle
 **Each class / module should only be responsible for one functionality / solve one problem.** 
