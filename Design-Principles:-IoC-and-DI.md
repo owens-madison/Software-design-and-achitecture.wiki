@@ -1,6 +1,3 @@
-Inversion of Convertrol
-AKA Hollywood Principle 
-
 ## Dependency
 * Anything in a program that another piece of code relies on to function.
 
