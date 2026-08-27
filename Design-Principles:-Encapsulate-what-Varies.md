@@ -12,6 +12,6 @@
 > > > * TaxCalculator taxCalculator  = new OHTaxCalculator();
 > > > * taxCalculator.calculateSalesTax(‘32.00’);
 > > * If changes needed to be made to the variable concrete OHTaxCalculator() method, then it can be modified where its encapsulated without having to change where it's used stably elsewhere in the code:
-> > > > * TaxCalculator taxCalculator  = new OHTaxCalculator();
-> > > > * taxCalculator.calculateSalesTax(‘32.00’);
+> > > * TaxCalculator taxCalculator  = new OHTaxCalculator();
+> > > * taxCalculator.calculateSalesTax(‘32.00’);
 * When changes must be made to the code, the encapsulated parts can be modified without affecting the rest of the code. 
