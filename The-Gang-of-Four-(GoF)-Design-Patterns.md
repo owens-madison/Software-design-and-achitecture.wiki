@@ -27,7 +27,7 @@
 
 ***
 
-## Creational
+## Creational Design Pattern
 **Creational design patterns address object creation.**
 * Their primary goal is to abstract the instantiation process in order to make the system independent of how its objects are created, composed, and represented.
 * Hides the complexities of object creation.
@@ -37,7 +37,7 @@
 
 ***
 
-## Structural
+## Structural Design Pattern
 **Structural design patterns address the composition of classes and objects in order to form larger structures.**
 * Focuses on how objects are assembled in order to build more complex systems, while still ensuring flexibility and scalability.
 * Helps to organize classes and objects into larger structures.
@@ -46,7 +46,7 @@
 
 ***
 
-## Behavioral
+## Behavioral Design Pattern
 **Behavioral design patterns address algorithms and the assignment of responsibilities among objects.**
 * Describes how objects communicate and interact in order to accomplish a task
 * Aims to define efficient, flexible, and loosely coupled communication between objects so that they can collaborate without being overly dependent on another’s concrete implementation.
