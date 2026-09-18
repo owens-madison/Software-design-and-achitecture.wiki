@@ -26,10 +26,10 @@
 ***
 ## Implementation Steps
 1. Create a service interface if there is not one already in place, allowing the proxy and service objects to be used interchangeably. 
-This may not be possible in pre-existing code because then all of the service’s clients would have to be modified to implement the service interface 
-An alternative would be to create the Proxy as a subclass of the service class instead, as this way it will inherit the service interface. 
+> * This may not be possible in pre-existing code because then all of the service’s clients would have to be modified to implement the service interface 
+> * An alternative would be to create the Proxy as a subclass of the service class instead, as this way it will inherit the service interface. 
 2. Create the proxy class (or subclass, see above), ensuring that it has a field to store a reference to an object of the service class.
-Normally, the proxy creates and manages the life cycle of the service object, but on rare occasions, a service object may be passed to the proxy from the client via the proxy’s constructor.
+> * Normally, the proxy creates and manages the life cycle of the service object, but on rare occasions, a service object may be passed to the proxy from the client via the proxy’s constructor.
 3. Add the desired methods to the proxy, remembering that at some point, some work will be delegated to the service object. 
 > * Consider adding a creation method that decides whether the client receives a proxy or a real service object (this may be a simple method in the proxy class, or potentially a factory method).
 > * Consider implementing lazy initialization for the service object.
