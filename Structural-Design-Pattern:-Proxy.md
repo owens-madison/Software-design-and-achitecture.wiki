@@ -1,5 +1,7 @@
 **Provides a stand-in for a target object, controlling access to it and allowing some process to be run before or after accessing it.**
 
+
+***
 * Useful for objects that consume a lot of resources, but are not needed at all times.
 > * This issue could be solved via lazy initialization, but all of the object’s clients would have to execute the lazy initialization code, which would result in a lot of code duplication. 
 > > * Lazy initialization: Only create an object when it’s needed rather than right away.
