@@ -1,6 +1,8 @@
 **Allows for a request to be passed recursively down a tree of simple and complex objects.**
 > Note: This design pattern should only be used when the core model of the application can be represented as a (upside down) tree.
 
+
+***
 * Allows a request to run recursively over all the components of a tree of objects.
 > * Recursion: A loop function that includes a call to itself, but also includes an exit condition to avoid an infinite loop. 
 > * This is beneficial because the client code will not be tightly coupled to the concrete objects composing the tree; the common interface allows for the recursive composite method to be passed down the object tree. 
@@ -18,11 +20,6 @@
 
 
 ***
-## Best Use Cases
-* This design pattern should be used when the client code needs to treat both simple and complex objects uniformly. 
-
-
-***
 ## Implementation Steps
 1. Ensure that the core model of the application can be represented as an upside down tree structure, breaking complex objects down into less complex ones.
 2. Create the Component Interface with a list of methods that are applicable to all objects, no matter the complexity. 
@@ -32,6 +29,11 @@
 > * The array must be able to store both leaves and containers, so ensure that it is declared with the Component Interface type.
 > * Keep in mind that the container should be delegating most of the work to its subsequent sub-classes. 
 6. To this class, add the methods for adding and removing elements to / from the container’s array of subclasses.  
+
+
+***
+## Best Use Cases
+* This design pattern should be used when the client code needs to treat both simple and complex objects uniformly. 
 
 
 ***
