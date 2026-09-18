@@ -11,12 +11,12 @@
 ***
 ## Elements
 * The Facade: A class that provides a more convenient point of access to a target system’s functionality(s), as it knows where and how in the system to direct the client’s request.
-> * Encapsulates the target system’s functionality, hiding it from the rest of the code and facilitating access to it
+> * Encapsulates the target system’s functionality, hiding it from the rest of the code and facilitating access to it.
 * An Additional Facade: An additional facade class that can be created in order to prevent complicating a single facade with too many unrelated features. 
 > * Additional facades can be used by both clients and other facade classes. 
 * The (target) System (or the Complex Subsystem): A set of various classes, and therefore objects that operate within a system. 
-> * The target system’s classes are not aware of the facade’s existence; they only communicate with each other within the bounds of the system
-* The Client: Uses the facade rather than directly calling the target system’s objects
+> * The target system’s classes are not aware of the facade’s existence; they only communicate with each other within the bounds of the system.
+* The Client: Uses the facade rather than directly calling the target system’s objects.
 
 
 ***
