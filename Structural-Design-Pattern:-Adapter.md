@@ -3,6 +3,8 @@
 
 **An object that converts data into a different format.** 
 
+
+***
 * Wraps the object to hide the complexity of the conversion; the wrapped object should not be aware of the adapter. 
 * Two-way adapters are also possible, allowing an object or data to be converted in both directions.
 
@@ -19,16 +21,6 @@
 
 
 ***
-## Best Use Cases
-* This design pattern should be used when a necessary existing class’ (i.e a legacy or 3rd party class)  code is incompatible with the rest of the code. 
-* This design pattern should be used in order to reuse several existing subclasses that lack some common functionality that can’t be added to the superclass (i.e b/c it’s a 3rd party, so we can’t modify the class code).
-> * Each subclass could be extended into a child class that contains the missing functionality, but each child class would contain identical code.
-> * Rather than doing this, the missing functionality could be placed into a singular adapter class that implements the subclasses’ common interface. 
-> * The objects with the missing features would be wrapped inside the adapter, and on the outside, the features would be available. 
-> * The target child class objects must have a common interface in order for this to work, and the adapter’s fields should follow that interface. 
-
-
-***
 ## Implementation Steps
 1. There must be at least 2 classes that have incompatible interfaces:
 > 1. A necessary service class that cannot be modified (i.e because it’s 3rd party or a legacy class with lots of existing dependencies).
@@ -42,6 +34,16 @@
 > * Most of the actual processing should be done by (and therefore directed to) the service object.
 > * The adapter itself should only handle interface or data format conversions. 
 6. The client code should not use the adapter via the client interface, which allows for adapters to be modified or extended without affecting the client code. 
+
+
+***
+## Best Use Cases
+* This design pattern should be used when a necessary existing class’ (i.e a legacy or 3rd party class)  code is incompatible with the rest of the code. 
+* This design pattern should be used in order to reuse several existing subclasses that lack some common functionality that can’t be added to the superclass (i.e b/c it’s a 3rd party, so we can’t modify the class code).
+> * Each subclass could be extended into a child class that contains the missing functionality, but each child class would contain identical code.
+> * Rather than doing this, the missing functionality could be placed into a singular adapter class that implements the subclasses’ common interface. 
+> * The objects with the missing features would be wrapped inside the adapter, and on the outside, the features would be available. 
+> * The target child class objects must have a common interface in order for this to work, and the adapter’s fields should follow that interface.
 
 
 ***
