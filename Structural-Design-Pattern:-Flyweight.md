@@ -31,11 +31,6 @@
 
 
 ***
-## Best Use Cases
-* When the program must support a large number of objects that struggle to fit in available RAM, and the objects are similar and / or contain duplicate states.
-
-
-***
 ## Implementation Steps
 1. Divide the fields of the class that will be turned into a flyweight into 2 parts:
 > * The intrinsic state (the fields that contain unchanging, and therefore shareable and reusable, data).
@@ -48,6 +43,11 @@
 5. The client stores (or calculates) extrinsic state values, and uses them to call the flyweight object’s (or the flyweight factory class’) methods. 
 > * For convenience, the extrinsic state and a field referencing the flyweight object may be moved into a separate context class.
 > * This would not reduce the number of objects from before, but would still reduce the amount of memory usage.
+
+
+***
+## Best Use Cases
+* When the program must support a large number of objects that struggle to fit in available RAM, and the objects are similar and / or contain duplicate states.
 
 
 ***
