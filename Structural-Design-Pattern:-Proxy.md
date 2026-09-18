@@ -20,20 +20,7 @@
 * The Service Class: A class containing a given business logic, that implements the Service Interface.
 * The Proxy Class: Has the same interface as the Service interface, and has a reference field that contains an object of the desired Service Class.
 * The Client: Code that is able to work with both Service and Proxy classes via the same interface.
-> * The client should be able to receive a proxy in place of a service object at any point in the code. 
-
-
-***
-## Best Use Cases
-* When working with a resource intensive service object that is only needed occasionally (can leverage lazy initialization via a virtual proxy).
-* When access control(s) needs to be implemented (can limit access to specific clients, by checking if their credentials match some given criteria, via a protection proxy).
-* When remote services need to be executed locally (the client’s request can be passed over the network via a remote proxy that hides the network details).
-* When a log of requests needs to be kept (via a logging proxy that logs requests before / after passing them to the service).
-* When request results need to be, or would benefit from being, cached (recurring requests that always yield the same results can be cached via a caching proxy, using the request parameters as cache keys).
-* When it is possible to remove a resource intensive object once it’s no longer in use (via a proxy that keeps a list of clients that referenced the service object or its results).
-* > The proxy may periodically go over the clients and verify that they are still active, removing them from the list if not. 
-* > If the list of clients is ever empty, then the proxy may remove the service object, freeing up system resources. 
-* > The proxy may also check if a client modified the service object, and allow other clients to use the unchanged service object. 
+> * The client should be able to receive a proxy in place of a service object at any point in the code.  
 
 
 ***
@@ -46,6 +33,19 @@ Normally, the proxy creates and manages the life cycle of the service object, bu
 3. Add the desired methods to the proxy, remembering that at some point, some work will be delegated to the service object. 
 > * Consider adding a creation method that decides whether the client receives a proxy or a real service object (this may be a simple method in the proxy class, or potentially a factory method).
 > * Consider implementing lazy initialization for the service object.
+
+
+***
+## Best Use Cases
+* When working with a resource intensive service object that is only needed occasionally (can leverage lazy initialization via a virtual proxy).
+* When access control(s) needs to be implemented (can limit access to specific clients, by checking if their credentials match some given criteria, via a protection proxy).
+* When remote services need to be executed locally (the client’s request can be passed over the network via a remote proxy that hides the network details).
+* When a log of requests needs to be kept (via a logging proxy that logs requests before / after passing them to the service).
+* When request results need to be, or would benefit from being, cached (recurring requests that always yield the same results can be cached via a caching proxy, using the request parameters as cache keys).
+* When it is possible to remove a resource intensive object once it’s no longer in use (via a proxy that keeps a list of clients that referenced the service object or its results).
+* > The proxy may periodically go over the clients and verify that they are still active, removing them from the list if not. 
+* > If the list of clients is ever empty, then the proxy may remove the service object, freeing up system resources. 
+* > The proxy may also check if a client modified the service object, and allow other clients to use the unchanged service object.
 
 
 ***
